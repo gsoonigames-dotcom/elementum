@@ -1,0 +1,291 @@
+POLÍTICA DE PRIVACIDAD — ELEMENTUM
+Última actualización: 18 de agosto de 2026
+
+
+Esta política explica qué datos trata la aplicación Elementum (el «Juego»),
+publicada por Gsooni Games, y con qué finalidad.
+
+Contacto: emma.gervasoni90@gmail.com
+
+EN RESUMEN: el Juego no pide registro, no pide correo electrónico y no accede a
+tu ubicación, contactos, fotos, cámara ni micrófono. Lo único que sale de tu
+dispositivo es, si decidís usar la clasificación global, el nombre que elijas y
+tu puntuación; y los datos que recoge Google AdMob cuando ves un anuncio.
+
+
+1. DATOS QUE TRATAMOS
+
+1.1 Datos que nos facilitás voluntariamente
+
+Si decidís participar en la clasificación global, el Juego envía a nuestro
+servidor:
+
+- Nombre para mostrar: el texto que vos escribís, de hasta 16 caracteres. Lo
+  elegís libremente y no se comprueba frente a ninguna identidad real. No
+  escribas tu nombre completo ni ningún dato personal si no querés que sea
+  público.
+
+- Identificador de jugador: un código aleatorio de 32 caracteres generado en tu
+  propio dispositivo la primera vez que abrís el Juego. No deriva de ningún
+  identificador del teléfono ni de tu cuenta: solo sirve para que tu marca se
+  actualice en lugar de duplicarse.
+
+- Puntuación: puntos obtenidos, enemigos derrotados y duración de la partida.
+
+La clasificación es OPCIONAL. Si no introducís un nombre, no se envía
+absolutamente nada: el Juego es plenamente funcional sin ella.
+
+1.2 Datos tratados automáticamente
+
+- Dirección IP: como en cualquier conexión a internet, nuestro proveedor de base
+  de datos recibe tu dirección IP al procesar la petición. Se usa únicamente
+  para entregar la respuesta y para protección frente a abusos. No la asociamos
+  a tu nombre ni la conservamos con fines de análisis.
+
+- Fecha y hora del servidor: al abrir el Juego se consulta la hora del servidor
+  para calcular la recarga de incursiones. Esta consulta no envía ningún dato
+  tuyo.
+
+1.3 Datos que permanecen en tu dispositivo
+
+Estos datos no se envían a ningún sitio y se borran al desinstalar el Juego:
+preferencias de idioma, calidad gráfica y volumen; progreso y mejoras
+permanentes; incursiones disponibles y su temporizador; y el recuento de
+anuncios vistos hoy.
+
+
+2. PUBLICIDAD
+
+El Juego es gratuito y completo. Podés ver un anuncio, siempre de forma
+voluntaria, para acelerar la recarga de incursiones. Nunca se muestra un
+anuncio sin que lo pidas.
+
+La publicidad la gestiona Google AdMob. Para servir anuncios, Google puede
+tratar el identificador de publicidad de tu dispositivo, la dirección IP, el
+modelo y la versión del sistema, y datos sobre tu interacción con el anuncio.
+Nosotros no tenemos acceso a esa información de forma individual: solo vemos
+estadísticas agregadas.
+
+Política de privacidad de Google: https://policies.google.com/privacy
+Cómo usa Google los datos de sus socios:
+https://policies.google.com/technologies/partner-sites
+
+Podés limitar la publicidad personalizada o restablecer tu identificador desde
+Ajustes de Android → Privacidad → Anuncios.
+
+
+3. TERCEROS CON LOS QUE SE COMPARTEN DATOS
+
+- Supabase (base de datos): almacena la clasificación global. Recibe el nombre
+  para mostrar, el identificador aleatorio, la puntuación y la dirección IP de
+  la conexión.
+
+- Google AdMob: muestra los anuncios opcionales. Recibe el identificador de
+  publicidad, la IP y datos técnicos del dispositivo.
+
+- Ko-fi: donaciones voluntarias. No recibe nada desde el Juego; solo se abre el
+  navegador, y cualquier dato lo tratás directamente con Ko-fi.
+
+No vendemos tus datos ni los cedemos a nadie con fines comerciales.
+
+
+4. FINALIDAD Y BASE LEGÍTIMA
+
+- Clasificación global: se trata sobre la base de tu consentimiento, que
+  otorgás al introducir voluntariamente un nombre. Podés retirarlo cuando
+  quieras (ver punto 6).
+
+- Publicidad: se trata sobre la base de tu consentimiento, que otorgás al
+  elegir ver un anuncio.
+
+- Funcionamiento y seguridad: interés legítimo en que el servicio funcione y no
+  sufra abusos.
+
+
+5. CONSERVACIÓN
+
+Las entradas de la clasificación se conservan mientras el servicio esté activo,
+porque su propósito es precisamente ser un ranking histórico. Podés solicitar su
+eliminación cuando quieras. Los datos locales viven en tu dispositivo hasta que
+desinstalás el Juego o borrás sus datos.
+
+
+6. TUS DERECHOS
+
+Podés solicitar el acceso, la rectificación o la eliminación de tu entrada en la
+clasificación escribiendo a emma.gervasoni90@gmail.com e indicando el nombre
+para mostrar que utilizaste. Atenderemos la solicitud en un plazo máximo de 30
+días.
+
+Para borrar todo lo local basta con desinstalar el Juego, o usar Ajustes de
+Android → Aplicaciones → Elementum → Borrar datos.
+
+Si te encontrás en la Unión Europea o el Reino Unido, disponés además de los
+derechos de limitación, oposición y portabilidad, y del derecho a reclamar ante
+tu autoridad de control.
+
+
+7. MENORES
+
+El Juego no está dirigido a menores de 13 años y no recogemos a sabiendas datos
+de personas de esa edad. Si creés que un menor nos ha facilitado datos,
+escribinos y los eliminaremos.
+
+
+8. SEGURIDAD
+
+Toda la comunicación viaja cifrada mediante HTTPS. El acceso a la base de datos
+está restringido por políticas que impiden leer o modificar entradas ajenas. Aun
+así, ningún sistema es infalible: no envíes a la clasificación información que no
+quieras que sea pública.
+
+
+9. CAMBIOS EN ESTA POLÍTICA
+
+Si modificamos esta política, actualizaremos la fecha del encabezado y
+publicaremos la nueva versión en esta misma dirección. Los cambios sustanciales
+se anunciarán además dentro del Juego.
+
+
+────────────────────────────────────────────────────────────────────────────
+
+PRIVACY POLICY — ELEMENTUM
+Last updated: 18 August 2026
+
+
+This policy explains what data the Elementum application (the "Game"),
+published by Gsooni Games, processes and why.
+
+Contact: emma.gervasoni90@gmail.com
+
+IN SHORT: the Game requires no sign-up, asks for no email address, and does not
+access your location, contacts, photos, camera or microphone. The only things
+that leave your device are — if you choose to use the global leaderboard — the
+display name you pick and your score, plus the data Google AdMob collects when
+you watch an ad.
+
+
+1. DATA WE PROCESS
+
+1.1 Data you provide voluntarily
+
+If you choose to take part in the global leaderboard, the Game sends the
+following to our server:
+
+- Display name: free text you type, up to 16 characters. You choose it freely
+  and it is not checked against any real identity. Do not enter your full name
+  or any personal detail you would not want to be public.
+
+- Player identifier: a random 32-character code generated on your own device the
+  first time you open the Game. It is not derived from any phone identifier or
+  account: it exists only so your entry is updated rather than duplicated.
+
+- Score: points scored, enemies defeated and run duration.
+
+The leaderboard is OPTIONAL. If you never enter a name, nothing at all is sent —
+the Game is fully playable without it.
+
+1.2 Automatically processed data
+
+- IP address: as with any internet connection, our database provider receives
+  your IP address in order to process the request. It is used solely to deliver
+  the response and to protect against abuse. We do not link it to your name or
+  retain it for analytics.
+
+- Server time: on launch the Game queries the server clock to calculate
+  incursion recharge. This request sends none of your data.
+
+1.3 Data that stays on your device
+
+The following is never transmitted and is removed when you uninstall the Game:
+language, graphics quality and volume preferences; progress and permanent
+upgrades; available incursions and their timer; and the count of ads watched
+today.
+
+
+2. ADVERTISING
+
+The Game is free and complete. You may voluntarily watch an ad to speed up
+incursion recharge. No ad is ever shown unless you ask for it.
+
+Advertising is served by Google AdMob. To deliver ads, Google may process your
+device's advertising identifier, IP address, device model and OS version, and
+data about your interaction with the ad. We have no access to that information
+individually — we see only aggregate statistics.
+
+Google Privacy Policy: https://policies.google.com/privacy
+How Google uses partner data:
+https://policies.google.com/technologies/partner-sites
+
+You can limit personalised advertising or reset your identifier via Android
+Settings → Privacy → Ads.
+
+
+3. THIRD PARTIES
+
+- Supabase (database): stores the global leaderboard. Receives the display name,
+  random identifier, score and connection IP address.
+
+- Google AdMob: serves the optional ads. Receives the advertising identifier, IP
+  and technical device data.
+
+- Ko-fi: voluntary donations. Receives nothing from the Game; it only opens your
+  browser, and any data is handled directly between you and Ko-fi.
+
+We do not sell your data or share it with anyone for commercial purposes.
+
+
+4. PURPOSE AND LEGAL BASIS
+
+- Global leaderboard: processed on the basis of your consent, given when you
+  voluntarily enter a name. You may withdraw it at any time (see section 6).
+
+- Advertising: processed on the basis of your consent, given when you choose to
+  watch an ad.
+
+- Operation and security: legitimate interest in keeping the service working and
+  free from abuse.
+
+
+5. RETENTION
+
+Leaderboard entries are kept for as long as the service is running, since their
+whole purpose is to be a historical ranking. You may request deletion at any
+time. Local data stays on your device until you uninstall the Game or clear its
+data.
+
+
+6. YOUR RIGHTS
+
+You may request access, correction or deletion of your leaderboard entry by
+writing to emma.gervasoni90@gmail.com, stating the display name you used. We
+will respond within 30 days at most.
+
+To erase everything stored locally, simply uninstall the Game or use Android
+Settings → Apps → Elementum → Clear data.
+
+If you are in the European Union or the United Kingdom, you additionally have
+the rights to restriction, objection and portability, and the right to lodge a
+complaint with your supervisory authority.
+
+
+7. CHILDREN
+
+The Game is not directed at children under 13 and we do not knowingly collect
+data from them. If you believe a child has provided us with data, contact us and
+we will delete it.
+
+
+8. SECURITY
+
+All communication travels encrypted over HTTPS. Database access is restricted by
+policies that prevent reading or modifying other people's entries. Even so, no
+system is infallible: do not submit anything to the leaderboard that you would
+not want to be public.
+
+
+9. CHANGES TO THIS POLICY
+
+If we change this policy we will update the date in the header and publish the
+new version at this same address. Substantial changes will additionally be
+announced inside the Game.
